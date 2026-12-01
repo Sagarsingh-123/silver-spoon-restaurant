@@ -4,25 +4,67 @@ import { useCart } from "../context/CartContext.jsx";
 import { fetchMenuItems } from "../services/menuService.js";
 import "./MenuSection.css";
 
+// Demo menu for live website
+const demoDishes = [
+  {
+    _id: "demo-1",
+    name: "Paneer Tikka",
+    description: "Delicious grilled paneer with traditional Indian spices.",
+    price: 299,
+    category: "Indian Starter",
+    image: "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600",
+    isAvailable: true,
+  },
+  {
+    _id: "demo-2",
+    name: "Butter Chicken",
+    description: "Creamy tomato gravy with tender chicken pieces.",
+    price: 399,
+    category: "Chef's Special",
+    image: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600",
+    isAvailable: true,
+  },
+  {
+    _id: "demo-3",
+    name: "Veg Biryani",
+    description: "Aromatic basmati rice cooked with fresh vegetables.",
+    price: 299,
+    category: "Main Course",
+    image: "https://images.unsplash.com/photo-1563379091339-03246963d51a?w=600",
+    isAvailable: true,
+  },
+  {
+    _id: "demo-4",
+    name: "Chocolate Brownie",
+    description: "Rich chocolate brownie for a perfect sweet ending.",
+    price: 199,
+    category: "Dessert",
+    image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600",
+    isAvailable: true,
+  },
+];
+
 function MenuSection() {
   const { addToCart } = useCart();
 
   const [dishes, setDishes] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
 
   useEffect(() => {
     const loadMenu = async () => {
       try {
-        setLoading(true);
-        setError("");
-
         const data = await fetchMenuItems();
 
-        setDishes(data.filter((dish) => dish.isAvailable !== false));
+        if (Array.isArray(data) && data.length > 0) {
+          setDishes(
+            data.filter((dish) => dish.isAvailable !== false)
+          );
+        } else {
+          setDishes(demoDishes);
+        }
       } catch (err) {
         console.error("Menu loading error:", err);
-        setError("Menu load nahi ho paya. Please try again later.");
+        setDishes(demoDishes);
       } finally {
         setLoading(false);
       }
@@ -48,8 +90,6 @@ function MenuSection() {
 
         {loading ? (
           <p className="section-subtitle">Loading menu...</p>
-        ) : error ? (
-          <p className="section-subtitle">{error}</p>
         ) : dishes.length === 0 ? (
           <p className="section-subtitle">
             No dishes available right now.
@@ -67,9 +107,7 @@ function MenuSection() {
                       loading="lazy"
                     />
                   ) : (
-                    <div className="menu-card-image">
-                      🍽️
-                    </div>
+                    <div className="menu-card-image">🍽️</div>
                   )}
 
                   <span className="menu-card-category">
