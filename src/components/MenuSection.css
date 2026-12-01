@@ -1,0 +1,144 @@
+.menu-section {
+  background: #ffffff;
+}
+
+.menu-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.menu-tag {
+  display: inline-block;
+  color: var(--color-gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.menu-heading .section-title span {
+  color: var(--color-gold);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.menu-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.menu-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.menu-card-image-wrapper {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+
+.menu-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu-card:hover .menu-card-image {
+  transform: scale(1.06);
+}
+
+.menu-card-category {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  background: var(--color-primary);
+  color: white;
+  padding: 7px 12px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.menu-card-content {
+  padding: 22px;
+}
+
+.menu-card-content h3 {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.menu-card-content > p {
+  color: var(--color-muted);
+  font-size: 13px;
+  min-height: 62px;
+  line-height: 1.7;
+}
+
+.menu-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.menu-card-price {
+  color: var(--color-primary);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.menu-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  transition: 0.3s;
+}
+
+.menu-add-btn:hover {
+  background: var(--color-primary-dark);
+}
+
+.menu-view-all {
+  display: flex;
+  justify-content: center;
+  margin-top: 45px;
+}
+
+@media (max-width: 1000px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-section {
+    padding: 60px 0;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .menu-card-image-wrapper {
+    height: 260px;
+  }
+
+  .menu-heading .section-title {
+    font-size: 36px;
+  }
+}
