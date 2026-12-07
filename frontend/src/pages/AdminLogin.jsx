@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import "./AdminLogin.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api";
 
 function AdminLogin({ onLoginSuccess }) {
   const [mode, setMode] = useState("login");

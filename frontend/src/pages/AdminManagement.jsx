@@ -18,7 +18,7 @@ import {
 import AdminNavigation from "../components/AdminNavigation.jsx";
 import "./AdminManagement.css";
 
-const API_URL = "http://localhost:5000/api/admin-management";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/admin-management";
 
 const AVAILABLE_MODULES = [
   { key: "menu", label: "Menu Management" },

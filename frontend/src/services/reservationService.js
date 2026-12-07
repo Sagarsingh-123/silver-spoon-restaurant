@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/reservations";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/reservations";
 
 // Admin Authentication
 const getAdminAuthHeaders = () => {

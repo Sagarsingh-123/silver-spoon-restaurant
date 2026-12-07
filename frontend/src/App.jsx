@@ -31,7 +31,7 @@ import Analytics from "./pages/Analytics.jsx";
 import Settings from "./pages/Settings.jsx";
 import CouponManagement from "./pages/CouponManagement.jsx";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://silver-spoon-restaurant.onrender.com";
 
 function getAdminDetails() {
   try {

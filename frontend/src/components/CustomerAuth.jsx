@@ -3,7 +3,7 @@ import { useState } from "react";
 import { User, Mail, Phone, Lock } from "lucide-react";
 import "./CustomerAuth.css";
 
-const API_URL = "http://localhost:5000/api/customer-auth";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/customer-auth";
 
 function CustomerAuth() {
   const [isLogin, setIsLogin] = useState(true);

@@ -10,7 +10,7 @@ import {
 
 import "./CustomerSetPassword.css";
 
-const API_URL = "http://localhost:5000/api/customer-auth";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/customer-auth";
 
 function CustomerSetPassword({ token }) {
   const [password, setPassword] = useState("");

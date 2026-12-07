@@ -3,7 +3,7 @@ import { useState } from "react";
 import { ShieldCheck, Lock, Eye, EyeOff } from "lucide-react";
 import "./AdminSetPassword.css";
 
-const API_URL = "http://localhost:5000/api/admin-management";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/admin-management";
 
 function AdminSetPassword({ token }) {
   const [password, setPassword] = useState("");

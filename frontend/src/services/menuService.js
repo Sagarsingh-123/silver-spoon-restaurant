@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/menu";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/menu";
 
 // Get Admin JWT Token
 const getAuthHeaders = () => {

@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/payments";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/payments";
 
 // Get Payment Gateway Configuration
 export const getPaymentConfiguration = async () => {

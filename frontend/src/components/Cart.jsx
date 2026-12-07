@@ -19,8 +19,8 @@ import {
 } from "../services/paymentService.js";
 import "./Cart.css";
 
-const API_URL = "http://localhost:5000/api/orders";
-const COUPON_API_URL = "http://localhost:5000/api/coupons";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/orders";
+const COUPON_API_URL = "https://silver-spoon-restaurant.onrender.com/api/coupons";
 
 const loadRazorpayScript = () =>
   new Promise((resolve) => {

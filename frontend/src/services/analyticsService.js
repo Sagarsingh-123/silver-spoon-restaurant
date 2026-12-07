@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/analytics";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/analytics";
 
 // Fetch Analytics Dashboard Data (Admin Only)
 export const fetchAnalytics = async () => {

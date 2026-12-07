@@ -28,8 +28,8 @@ import {
 
 import "./CustomerProfile.css";
 
-const API_URL = "http://localhost:5000/api/orders";
-const SOCKET_URL = "http://localhost:5000";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/orders";
+const SOCKET_URL = "https://silver-spoon-restaurant.onrender.com";
 
 const trackingSteps = [
   { status: "Pending", label: "Order Received", icon: Package },

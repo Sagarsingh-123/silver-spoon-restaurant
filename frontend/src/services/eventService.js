@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/events";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/events";
 
 const getAuthHeaders = () => {
   const token = sessionStorage.getItem("adminToken");

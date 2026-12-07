@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ShieldCheck, LoaderCircle } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api/admin-management";
+const API_URL = "https://silver-spoon-restaurant.onrender.com/api/admin-management";
 
 function OwnerTransferAcceptance({ token }) {
   const [status, setStatus] = useState("loading");
