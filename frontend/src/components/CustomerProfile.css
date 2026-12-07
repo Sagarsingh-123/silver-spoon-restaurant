@@ -1,0 +1,550 @@
+
+.customer-profile-page {
+  min-height: 100vh;
+  padding: 40px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #17120e, #392719);
+}
+
+.customer-profile-card {
+  width: 100%;
+  max-width: 850px;
+  padding: 30px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+.profile-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #a66a25;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #f5e8d7;
+  color: #a66a25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.customer-profile-card h1 {
+  text-align: center;
+  color: #a66a25;
+  margin-bottom: 8px;
+}
+
+.profile-welcome {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.profile-details > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px;
+  background: #faf7f2;
+  border-radius: 9px;
+  color: #a66a25;
+}
+
+.profile-details span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #333;
+  overflow-wrap: anywhere;
+}
+
+.profile-details small {
+  color: #888;
+}
+
+.profile-orders {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px;
+  margin-top: 22px;
+  background: #faf7f2;
+  border-radius: 9px;
+  color: #a66a25;
+}
+
+.profile-orders p {
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.customer-orders-list {
+  margin-top: 25px;
+}
+
+.orders-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.orders-title-row h2 {
+  font-size: 20px;
+  color: #392719;
+}
+
+.refresh-orders {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #a66a25;
+  border-radius: 7px;
+  background: white;
+  color: #a66a25;
+  cursor: pointer;
+}
+
+.refresh-orders:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.customer-order-card {
+  padding: 18px;
+  margin-bottom: 18px;
+  border: 1px solid #eee2d4;
+  border-radius: 12px;
+  background: #fffdfa;
+}
+
+.customer-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  color: #392719;
+  overflow-wrap: anywhere;
+}
+
+.order-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #fff0d8;
+  color: #a66a25;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.order-status.delivered {
+  background: #e4f6e9;
+  color: #238343;
+}
+
+.order-status.preparing {
+  background: #fff0d8;
+  color: #a66a25;
+}
+
+.order-status.ready {
+  background: #e5efff;
+  color: #2865ad;
+}
+
+.order-status.cancelled {
+  background: #ffe5e5;
+  color: #c62828;
+}
+
+.customer-order-date {
+  margin-top: 10px;
+  color: #888;
+  font-size: 12px;
+}
+
+/* Live Order Tracking */
+
+.order-tracking {
+  margin: 20px 0;
+  padding: 18px 14px;
+  background: #faf7f2;
+  border-radius: 10px;
+}
+
+.order-tracking h3 {
+  color: #392719;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+.tracking-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  gap: 5px;
+}
+
+.tracking-steps::before {
+  content: "";
+  position: absolute;
+  top: 17px;
+  left: 12%;
+  right: 12%;
+  height: 3px;
+  background: #ded6cc;
+  z-index: 0;
+}
+
+.tracking-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  width: 25%;
+  text-align: center;
+  color: #999;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.tracking-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5e0d9;
+  color: #888;
+  border: 3px solid #faf7f2;
+}
+
+.tracking-step.completed {
+  color: #a66a25;
+}
+
+.tracking-step.completed .tracking-icon {
+  background: #a66a25;
+  color: white;
+}
+
+.tracking-message {
+  margin-top: 20px;
+  padding: 11px;
+  border-radius: 7px;
+  background: #f5e8d7;
+  color: #80501b;
+  font-size: 13px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.tracking-cancelled {
+  color: #c62828;
+  background: #ffe5e5;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.customer-order-items {
+  margin: 15px 0;
+}
+
+.customer-order-items p {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 0;
+  color: #555;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.customer-order-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  color: #392719;
+}
+
+.customer-order-footer strong {
+  color: #a66a25;
+}
+
+.customer-payment-status {
+  margin-top: 12px;
+  color: #777;
+  font-size: 13px;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+}
+
+.no-orders h3 {
+  margin: 12px 0;
+  color: #392719;
+}
+
+.no-orders a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #a66a25;
+}
+
+.orders-error {
+  padding: 15px;
+  color: #c62828;
+}
+
+.orders-error button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding: 9px 13px;
+  border: none;
+  background: #a66a25;
+  color: white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.profile-loading {
+  padding: 18px 5px;
+  color: #888;
+  text-align: center;
+}
+
+.live-tracking-status {
+  margin-bottom: 15px;
+  color: #777;
+  font-size: 12px;
+}
+
+/* My Reservations */
+
+.reservation-profile-heading {
+  margin-top: 35px;
+}
+
+.customer-reservation-card {
+  padding: 18px;
+  margin-bottom: 18px;
+  border: 1px solid #eee2d4;
+  border-radius: 12px;
+  background: #fffdfa;
+}
+
+.reservation-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #fff0d8;
+  color: #a66a25;
+}
+
+.reservation-status.pending {
+  background: #fff0d8;
+  color: #a66a25;
+}
+
+.reservation-status.confirmed {
+  background: #e4f6e9;
+  color: #238343;
+}
+
+.reservation-status.rejected,
+.reservation-status.cancelled {
+  background: #ffe5e5;
+  color: #c62828;
+}
+
+.reservation-status.completed {
+  background: #e5efff;
+  color: #2865ad;
+}
+
+.reservation-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.reservation-details-grid > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  border-radius: 8px;
+  background: #faf7f2;
+  color: #a66a25;
+  min-width: 0;
+}
+
+.reservation-details-grid span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.reservation-details-grid small,
+.reservation-special-request small {
+  color: #888;
+  font-size: 11px;
+}
+
+.reservation-details-grid strong {
+  color: #392719;
+  font-size: 13px;
+}
+
+.reservation-special-request {
+  margin-top: 15px;
+  padding: 13px;
+  border-radius: 8px;
+  background: #faf7f2;
+}
+
+.reservation-special-request p {
+  margin-top: 6px;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.cancel-reservation-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 17px;
+  padding: 11px 14px;
+  border: 1px solid #c62828;
+  border-radius: 7px;
+  background: white;
+  color: #c62828;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cancel-reservation-btn:hover {
+  background: #c62828;
+  color: white;
+}
+
+.cancel-reservation-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.reservation-info-message,
+.reservation-rejected-message,
+.reservation-cancelled-message {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.reservation-info-message {
+  background: #e4f6e9;
+  color: #238343;
+}
+
+.reservation-rejected-message,
+.reservation-cancelled-message {
+  background: #ffe5e5;
+  color: #c62828;
+}
+
+/* Logout */
+
+.profile-logout {
+  width: 100%;
+  padding: 13px;
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #a66a25;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-logout:hover {
+  background: #80501b;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .customer-profile-card {
+    padding: 20px 15px;
+  }
+
+  .tracking-step {
+    font-size: 9px;
+  }
+
+  .tracking-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .tracking-steps::before {
+    top: 15px;
+  }
+
+  .orders-title-row h2 {
+    font-size: 17px;
+  }
+
+  .reservation-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-reservation-card,
+  .customer-order-card {
+    padding: 14px;
+  }
+}

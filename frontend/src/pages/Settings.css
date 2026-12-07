@@ -1,0 +1,188 @@
+
+.settings-page {
+  display: flex;
+  min-height: 100vh;
+  background: #f8f5ef;
+  color: #173b2c;
+}
+
+.settings-main {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.settings-header {
+  margin: 30px 0;
+}
+
+.settings-header h1 {
+  font-size: 32px;
+  margin: 8px 0;
+  color: #173b2c;
+}
+
+.settings-header p {
+  color: #777;
+}
+
+.settings-form {
+  max-width: 750px;
+  padding: 30px;
+  margin-bottom: 30px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.settings-form h2 {
+  margin-bottom: 25px;
+  color: #173b2c;
+}
+
+.settings-form label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: 600;
+  color: #173b2c;
+}
+
+.settings-form input,
+.settings-form textarea,
+.settings-form select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.settings-form input:focus,
+.settings-form textarea:focus,
+.settings-form select:focus {
+  border-color: #b18b52;
+}
+
+.settings-form textarea {
+  resize: vertical;
+}
+
+.settings-form .website-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.settings-form .website-toggle input {
+  width: auto;
+  accent-color: #173b2c;
+}
+
+.settings-form button {
+  margin-top: 25px;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 7px;
+  background: #173b2c;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.settings-form button:hover {
+  background: #24563e;
+}
+
+.settings-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Payment Gateway Section */
+
+.payment-gateway-section {
+  border-top: 4px solid #b88645;
+}
+
+.payment-gateway-section > p {
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.payment-gateway-section form {
+  width: 100%;
+}
+
+.payment-gateway-section .gateway-help {
+  margin-top: 8px;
+  margin-bottom: 15px;
+  font-size: 13px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.payment-gateway-section .website-toggle {
+  padding: 13px;
+  background: #f8f5ef;
+  border-radius: 8px;
+}
+
+.payment-gateway-section .website-toggle input {
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.payment-gateway-section input[type="password"] {
+  letter-spacing: 1px;
+}
+
+.payment-gateway-section button {
+  background: #b88645;
+}
+
+.payment-gateway-section button:hover {
+  background: #946c36;
+}
+
+.settings-success {
+  max-width: 750px;
+  padding: 12px;
+  background: #e5f5e9;
+  color: #176b35;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+.settings-error {
+  max-width: 750px;
+  padding: 12px;
+  background: #fde8e8;
+  color: #b42318;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .settings-page {
+    flex-direction: column;
+  }
+
+  .settings-main {
+    padding: 18px;
+  }
+
+  .settings-form {
+    padding: 20px;
+  }
+
+  .settings-header h1 {
+    font-size: 25px;
+  }
+}

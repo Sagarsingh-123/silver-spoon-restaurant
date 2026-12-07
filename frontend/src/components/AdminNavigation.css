@@ -1,0 +1,42 @@
+.admin-navigation {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 15px 25px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.admin-navigation button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #173b2c;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-navigation button:hover {
+  background: #c9a56a;
+  color: #10291f;
+}
+
+@media (max-width: 500px) {
+  .admin-navigation {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .admin-navigation button {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+}

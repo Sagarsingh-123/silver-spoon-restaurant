@@ -1,0 +1,340 @@
+
+.admin-management-heading {
+  margin: 28px 0;
+}
+
+.admin-management-heading h1 {
+  margin: 5px 0;
+  font-size: 30px;
+  color: #222;
+}
+
+.admin-management-heading p {
+  color: #777;
+}
+
+.admin-management-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.admin-management-card-title,
+.admin-management-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-management-card-title {
+  justify-content: flex-start;
+  color: #9b7135;
+}
+
+.admin-management-card-title h2,
+.admin-management-list-heading h2 {
+  margin: 0;
+  color: #222;
+  font-size: 21px;
+}
+
+.admin-management-card > p,
+.admin-management-list-heading p {
+  color: #777;
+  margin: 10px 0 22px;
+}
+
+.admin-management-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.admin-management-form-group label {
+  font-weight: 600;
+  color: #333;
+}
+
+.admin-management-form-group input,
+.admin-management-form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  background: #fff;
+}
+
+.admin-management-form-group input:focus,
+.admin-management-form-group select:focus {
+  border-color: #a77a3d;
+}
+
+.admin-management-card form > button,
+.admin-management-refresh {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 18px;
+  background: #9b7135;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-management-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-management-error,
+.admin-management-success {
+  padding: 12px 15px;
+  border-radius: 7px;
+  margin: 12px 0;
+}
+
+.admin-management-error {
+  color: #b42318;
+  background: #fde8e8;
+}
+
+.admin-management-success {
+  color: #218838;
+  background: #e5f5e9;
+}
+
+.admin-management-info {
+  padding: 13px;
+  background: #f5f6f3;
+  border-radius: 7px;
+  color: #52665a !important;
+}
+
+.admin-permission-box {
+  padding: 18px;
+  margin-bottom: 20px;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  background: #fcfcfa;
+}
+
+.admin-permission-box h3 {
+  margin: 0 0 12px;
+  color: #26352d;
+}
+
+.admin-permission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.admin-permission-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 7px;
+  cursor: pointer;
+  color: #39483e;
+  font-size: 14px;
+}
+
+.admin-permission-option input {
+  width: 16px;
+  height: 16px;
+  accent-color: #173b2c;
+  cursor: pointer;
+}
+
+.admin-management-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-management-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.admin-management-table th,
+.admin-management-table td {
+  text-align: left;
+  padding: 14px 12px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.admin-management-table th {
+  background: #faf7f2;
+  color: #333;
+  font-size: 14px;
+}
+
+.admin-management-table td {
+  color: #555;
+  font-size: 14px;
+}
+
+.admin-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-status.active {
+  background: #e5f5e9;
+  color: #218838;
+}
+
+.admin-status.pending {
+  background: #fff3d9;
+  color: #9b6b12;
+}
+
+.admin-status.revoked {
+  background: #fde8e8;
+  color: #b42318;
+}
+
+.admin-management-refresh {
+  background: #333;
+  white-space: nowrap;
+}
+
+.admin-row-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  min-width: 150px;
+}
+
+.admin-access-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 11px;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-access-button.revoke {
+  background: #fde8e8;
+  color: #b42318;
+}
+
+.admin-access-button.activate {
+  background: #e5f5e9;
+  color: #218838;
+}
+
+.admin-access-button.role {
+  background: #e9efff;
+  color: #294c9b;
+}
+
+.admin-access-button.delete {
+  background: #b42318;
+  color: #fff;
+}
+
+.admin-role-editor {
+  width: 260px;
+  max-width: 100%;
+  padding: 12px;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  background: #fcfcfa;
+}
+
+.admin-role-editor p {
+  font-weight: 600;
+  color: #333;
+}
+
+.admin-role-editor > button {
+  margin: 5px 5px 0 0;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #9b7135;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.admin-management-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #9b7135;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 5px 0 25px;
+}
+
+.admin-management-denied {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.admin-management-denied h2 {
+  margin-bottom: 5px;
+}
+
+.admin-management-denied p {
+  color: #777;
+}
+
+.admin-management-denied a {
+  margin-top: 15px;
+  color: #9b7135;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .admin-management-card {
+    padding: 17px;
+  }
+
+  .admin-management-heading h1 {
+    font-size: 25px;
+  }
+
+  .admin-management-list-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-permission-grid {
+    grid-template-columns: 1fr;
+  }
+}

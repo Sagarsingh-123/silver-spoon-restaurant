@@ -1,0 +1,22 @@
+{
+  "name": "silver-spoon-backend",
+  "version": "1.0.0",
+  "description": "Silver Spoon Restaurant Backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.0.0",
+    "nodemailer": "^10.6.3",
+    "razorpay": "^2.9.8",
+    "socket.io": "^4.8.4"
+  }
+}
